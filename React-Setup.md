@@ -9,12 +9,11 @@
 * `cd components`
 * `touch Header.jsx'
 ```javascript
-import React from 'react'
 import {Navbar,Nav,Container} from 'react-bootstrap'
 import{FaShoppingCart,FaUser} from 'react-icons/fa'
 const Header = () => {
   return (
-    <Header>
+    <header>
       <Navbar bg="dark" variant='dark' expand="md" collapseOnSelect>
         <Container>
             <Navbar.Brand href="/">CndShop</Navbar.Brand>
@@ -25,14 +24,14 @@ const Header = () => {
                     <Nav.Link href="/login"><FaUser/>Sign In</Nav.Link>
                 </Nav>
             </Navbar.Collapse>
-               
         </Container>
       </Navbar>
-    </Header>
+    </header>
   )
 }
 
 export default Header
+
 
 ``` 
 
